@@ -1,0 +1,62 @@
+body{
+font-family:Arial;
+margin:0;
+padding:0;
+text-align:center;
+background:#f4f4f4;
+}
+
+nav{
+background:#4CAF50;
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+}
+
+section{
+padding:50px;
+animation:fade 2s;
+}
+
+.hero{
+background:#e8f5e9;
+height:300px;
+}
+
+button{
+background:#4CAF50;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:green;
+}
+
+input{
+padding:10px;
+width:250px;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+@media(max-width:600px){
+nav a{
+display:block;
+margin:10px;
+}
+}
